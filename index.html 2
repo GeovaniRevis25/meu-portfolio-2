@@ -1,0 +1,77 @@
+<!--
+PROJETO: Meu primeiro portfólio em HTML
+
+OBJETIVO:
+Este projeto foi criado para praticar os conceitos básicos de HTML e CSS,
+como estrutura de página, uso de tags e estilização simples.
+
+O QUE EU APRENDI:
+- Criar a estrutura básica de um site com HTML
+- Utilizar tags como h1, h2, p e div
+- Aplicar estilos com CSS (cores, espaçamento e layout simples)
+
+ESTRUTURA DO CÓDIGO:
+- <head>: contém configurações da página (título e estilos)
+- <body>: parte visível do site
+
+SEÇÕES DO SITE:
+- Título: meu nome e área de estudo
+- Sobre mim: breve descrição pessoal
+- Projetos: exemplo simples de projeto
+- Contato: informação para contato
+
+OBSERVAÇÃO:
+Este é um projeto inicial, com foco em aprendizado. Pretendo evoluir
+com mais funcionalidades, design melhorado e uso de outras tecnologias.
+
+AUTOR:
+Geovani Sousa
+--><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio - Geovani</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #111;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            color: #00bcd4;
+        }
+
+        div {
+            background-color: #1f1f1f;
+            margin: 15px;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Geovani Sousa</h1>
+    <p>Iniciante em HTML</p>
+
+    <div>
+        <h2>Sobre mim</h2>
+        <p>Estou aprendendo programação e criando meus primeiros sites.</p>
+    </div>
+
+    <div>
+        <h2>Projetos</h2>
+        <p>✔ Minha primeira página HTML</p>
+    </div>
+
+    <div>
+        <h2>Contato</h2>
+        <p>Email: seuemail@email.com</p>
+    </div>
+
+</body>
+</html>
